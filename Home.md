@@ -29,8 +29,8 @@
 <li>Terrace / Rooftop</li>
 </ul>
 
-<h2>My Image</h2>
-<img src="image.jpg" width="200" height="200">
+<h2><b>LUXURY CONSTRUCTION</b></h2>
+<img src="Screenshot 2026-03-07 174309image.jpg" width="600" height="600">
 
 <h2>Visit Website</h2>
 <a href="https://www.google.com">Click Here</a>
